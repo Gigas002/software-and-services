@@ -1,7 +1,7 @@
-name = "proton_cachyos"
+name = "proton_cachyos_native"
 runner = "proton"
 # Proton's compat data dir; the Wine prefix is its pfx/.
-prefix = "~/prefixes/proton_cachyos"
+prefix = "~/prefixes/proton_cachyos_native"
 
 [proton]
 build = "/usr/share/steam/compatibilitytools.d/proton-cachyos-native"
