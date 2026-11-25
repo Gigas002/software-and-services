@@ -2,7 +2,7 @@
 
 _pkgname=tgrs
 pkgname=tgrs-git
-pkgver=r1025.gbe21cb3
+pkgver=r1027.gdd8214a
 pkgrel=1
 pkgdesc='A simple TUI for Telegram'
 arch=('x86_64' 'aarch64')

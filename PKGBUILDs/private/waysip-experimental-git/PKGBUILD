@@ -2,7 +2,7 @@
 
 _pkgname="waysip"
 pkgname="${_pkgname}-experimental-git"
-pkgver=r338.3c23179
+pkgver=r339.b6ee28c
 pkgrel=1
 pkgdesc="A wayland-native, blazing-fast area selection tool"
 arch=('x86_64')

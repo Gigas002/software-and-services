@@ -1,6 +1,6 @@
 pkgbase = wayshot-experimental-git
 	pkgdesc = Screenshotting tool for wayland compositors
-	pkgver = r708.29436b2
+	pkgver = r709.5aace6d
 	pkgrel = 1
 	url = https://github.com/Gigas002/wayshot
 	arch = x86_64

@@ -2,7 +2,7 @@
 
 _pkgname="wayshot"
 pkgname="${_pkgname}-experimental-git"
-pkgver=r708.29436b2
+pkgver=r709.5aace6d
 pkgrel=1
 pkgdesc="Screenshotting tool for wayland compositors"
 arch=("x86_64")
