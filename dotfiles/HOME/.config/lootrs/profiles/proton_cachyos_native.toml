@@ -1,7 +1,6 @@
-# Migrated from Lutris (wine runner, version proton-cachyos-native).
-name = "proton_cachyos"
+name = "proton_cachyos_native"
 runner = "umu"
-prefix = "~/prefixes/proton"
+prefix = "~/prefixes/proton_cachyos_native"
 
 [env]
 PROTON_FSR4_UPGRADE = "0"
