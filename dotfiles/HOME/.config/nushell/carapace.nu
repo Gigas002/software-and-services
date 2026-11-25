@@ -54,13 +54,8 @@ let carapace_completer = {|place|
   if ($spans | length) == 1 {
     null
   } else {
-    with-env {
-      CARAPACE_SHELL: 'nushell'
-      CARAPACE_SHELL_ALIASES: (scope aliases | get name | uniq | str join "\n")
-      CARAPACE_SHELL_BUILTINS: (help commands | where category != "" | get name | each { split row " " | first } | uniq  | str join "\n")
-      CARAPACE_SHELL_FUNCTIONS: (help commands | where category == "" | get name | each { split row " " | first } | uniq  | str join "\n")
-      CARAPACE_SHELL_VARIABLES: (scope variables | get name | uniq | str join "\n")
-    } {
+    let carapace_env = { CARAPACE_SHELL: 'nushell' }
+    with-env $carapace_env {
       carapace $spans.0 nushell ...$spans | from json
     }
   }
@@ -74,3 +69,4 @@ $current.completions.external = ($current.completions.external
 | upsert completer { if $in == null { $carapace_completer } else { $in } })
 
 $env.config = $current
+    
