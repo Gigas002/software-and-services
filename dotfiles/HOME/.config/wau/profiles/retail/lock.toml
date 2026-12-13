@@ -7,19 +7,19 @@ slug = "Details"
 name = "Details"
 description = ""
 url = "https://github.com/Tercioo/Details-Damage-Meter"
-download_url = "file:///home/gigas/.cache/wau/git/git-build/Details/r3032.256a0d70.zip"
-date_published = "2026-11-09T03:37:16Z"
-version = "r3032.256a0d70"
-changelog_url = "data:,256a0d70%20More%20fixes%20for%20cooltip%0A3ed3a66e%20Player%20color%20and%20spells%20display%20added.%0Ad22dad42%20Secret%20error%20on%20cooltips%0A6b47ab8c%20Player%20name%20length%20minimum%20value%20reduced%20to%2010%2C%20down%20from%2050.%0Af7d6f192%20Framework%20update%0A756c3883%20Update%20font%20and%20add%20transliterate%20%28Flamanis%29%0A195e9430%20Add%20translit%20on%20forever/midnight%0A81b19e69%20Update%20accidental%20presidency%20font%20to%20try%20to%20fix%20font%20slug%20issue%0A318be35d%20More%20fixes%20for%20Forever%0Ab82082b8%20Fix%20show%20percent%0A"
+download_url = "file:///home/gigas/.cache/wau/git/git-build/Details/r3058.d9f34668.zip"
+date_published = "2026-12-09T01:39:45Z"
+version = "r3058.d9f34668"
+changelog_url = "data:,d9f34668%20Don%27t%20load%20raid%20check%20on%20forever%0A2b3ebda3%20Bump%20version%20for%20release%0Afeb6c2dd%20Merge%20pull%20request%20%231180%20from%20brevitywithorion/fix/bar-border-decimal-thickness%0A64deded7%20Fix%20%231178%3A%20%5BRetail%5D%20Width%20-%20Secret%20Number%20Value%20-%20LUA%0A10d078f6%20Fix%20%231177%3A%20%5BRetail%5D%20Mythic%2B%20Storage%20queue%20error%3A%20overallSegment%20is%20a%20boolean%20value%20%28segments.lua%3A424%29%0A4592ca78%20Fix%20Streamer%21%20plugin%0Aa6262662%20Bump%20version%0Ac7d22b6e%20Fix%20classic%20tocs%0Ad58c5f6a%20Retail%20toc%20update%0A116eaa1f%20Fixes%2C%20toc%20and%20plugin%20updates%0A"
 folders = [
-    "Details_DataStorage",
-    "Details_Compare2",
     "Details",
-    "Details_RaidCheck",
-    "Details_Streamer",
-    "Details_EncounterDetails",
     "Details_Vanguard",
+    "Details_Compare2",
+    "Details_DataStorage",
     "Details_TinyThreat",
+    "Details_Streamer",
+    "Details_RaidCheck",
+    "Details_EncounterDetails",
 ]
 
 [package.options]
@@ -34,10 +34,10 @@ slug = "ZSBT"
 name = "ZSBT"
 description = ""
 url = "https://github.com/Zorellion/ZSBT"
-download_url = "file:///home/gigas/.cache/wau/git/git-build/ZSBT/r96.35637d4.zip"
-date_published = "2026-11-13T23:28:44Z"
-version = "r96.35637d4"
-changelog_url = "data:,35637d4%20Release%20v3.5.9%0A1d947f2%20Release%20v3.5.8%0Af0228e9%20Release%20v3.5.7%0A83047fa%20Release%20v3.5.6%0Adb34b35%20Release%20v3.5.5%0A2908e69%20Release%20v3.5.4%0A4719103%20Release%20v3.5.3%0Ad12c76c%20Expand%20v3.5.2%20changelog%20notes%0Acbf3d79%20Release%20v3.5.2%0Ae5da576%20Release%20v3.5.1%3A%20aura%20notifications%20in%20secret%20contexts%20%2B%20dedup%20fix%0A"
+download_url = "file:///home/gigas/.cache/wau/git/git-build/ZSBT/r476.b275e68.zip"
+date_published = "2026-12-10T05:36:50Z"
+version = "r476.b275e68"
+changelog_url = "data:,b275e68%20Release%20v4.2.4%0Ab0bc489%20Release%20v4.2.3%0A0b5cf59%20Release%20v4.2.2%0A2dfa2d6%20Release%20v4.2.1%0Abe81337%20Release%20v4.2.0%0Acb733cd%20Release%20v4.1.10%0A14b927b%20Release%20v4.1.9%0A4d4bf01%20Release%20v4.1.8%0A901fb80%20Release%20v4.1.7%0A7bbb734%20v4.1.6%20%E2%80%94%20fix%20UT%20kill%20announcer%20foreign-kill%20leaks%20and%20era%20Hunter%20pet%20damage%0A"
 folders = ["ZSBT"]
 
 [package.options]
@@ -52,10 +52,10 @@ slug = "kemayo/wow-handynotes-midnight"
 name = "wow-handynotes-midnight"
 description = "World of Warcraft addon to tell you where treasures are in the Midnight expansion (requires HandyNotes)"
 url = "https://github.com/kemayo/wow-handynotes-midnight"
-download_url = "https://api.github.com/repos/kemayo/wow-handynotes-midnight/releases/assets/663247076"
-date_published = "2026-10-21T17:18:13Z"
-version = "v73"
-changelog_url = "data:,%23%23%20Changed%20in%20v73%0D%0A%0D%0A%2A%20Dust%20%27Em%20Off%3A%20minor%20coordinate%20tweaks%20in%20the%20third%20set%0D%0A%2A%20Requirement%20text%20for%20%22any%20of%20these%22%20groups%20now%20reads%20as%20alternatives%2C%20rather%20than%20as%20if%20all%20of%20them%20were%20needed%0D%0A%2A%20The%20map%20does%20less%20repeated%20work%20when%20it%20refreshes%2C%20which%20should%20help%20in%20zones%20with%20a%20lot%20of%20points%0D%0A%2A%20Fix%20route%20lines%20sometimes%20not%20drawing%20again%20after%20an%20error%20elsewhere%20on%20the%20map%0D%0A%0D%0A"
+download_url = "https://api.github.com/repos/kemayo/wow-handynotes-midnight/releases/assets/830088819"
+date_published = "2026-12-04T02:25:49Z"
+version = "v75"
+changelog_url = "data:,%23%23%20Changed%20in%20v75%0D%0A%0D%0A%2A%20Updated%20for%2012.1.7%0D%0A%0D%0A"
 folders = ["HandyNotes_MidnightTreasures"]
 
 [package.options]
@@ -88,11 +88,14 @@ slug = "deadlybossmods/dbm-vanilla"
 name = "DBM-Vanilla"
 description = "Deadly Boss Mods (DBM) - Vanilla and Season of Discovery mods (Classic and Retail)"
 url = "https://github.com/DeadlyBossMods/DBM-Vanilla"
-download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Vanilla/releases/assets/704287730"
-date_published = "2026-11-03T04:27:49Z"
-version = "r835"
-changelog_url = "data:,%23%20DBM%20-%20Vanilla%20and%20Season%20of%20Discovery%0D%0A%0D%0A%23%23%20%5Br835%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/tree/r835%29%20%282026-11-03%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/compare/r834...r835%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/releases%29%0D%0A%0D%0A-%20Update%20a%20few%20world%20bosses%20%28%23586%29%20%20%0D%0A%20%20%20%20%2A%20Remove%20uneeded%20antispam%20%20%0D%0A%20%20%20%20%2A%20remove%20unndeded%20check%20for%20dest%20type%20player%20%20%0D%0A%20%20%20%20%2A%20IsDestTypePlayer%20to%20avoid%20showing%20pets%20in%20the%20frame%20%20%0D%0A%20%20%20%20%2A%20Added%20too%20many%20%20%0D%0A%20%20%20%20%2A%20missed%20one%20%20%0D%0A%20%20%20%20%2A%20Update%20some%20world%20bosses%20%20%0D%0A%20%20%20%20%2A%20fix%20error%20%20%0D%0A%20%20%20%20%2A%20reordering%20%20%0D%0A%20%20%20%20%2A%20all%20all%20swirl%20spell%20ids%20%20%0D%0A%20%20%20%20%2A%20adjust%20antispam%20%20%0D%0A%20%20%20%20%2A%20remove%20swirl%2C%20its%20constantly%20being%20cast%20%20%0D%0A%20%20%20%20%2A%20specialwarning%20for%20heal%20for%20emeriss%20%20%0D%0A%20%20%20%20%2A%20switch%20order%20%20%0D%0A%20%20%20%20%2A%20SoD%20only%20for%20spell%20for%20Ysondre%2C%20add%20personal%20specialwarning%20for%20volatile%20infection%20%20%0D%0A%20%20%20%20%2A%20code%20alignment%20%20%0D%0A%20%20%20%20%2A%20fix%20error%20%20%0D%0A%20%20%20%20%2A%20reorder%20%20%0D%0A-%20Update%20raz4%20%28%23587%29%20%20%0D%0A%20%20%20%20%2A%20Remove%20uneeded%20antispam%20%20%0D%0A%20%20%20%20%2A%20remove%20unndeded%20check%20for%20dest%20type%20player%20%20%0D%0A%20%20%20%20%2A%20IsDestTypePlayer%20to%20avoid%20showing%20pets%20in%20the%20frame%20%20%0D%0A%20%20%20%20%2A%20Added%20too%20many%20%20%0D%0A%20%20%20%20%2A%20missed%20one%20%20%0D%0A%20%20%20%20%2A%20Update%20Razuvious%20%20%0D%0A%20%20%20%20%2A%20fix%20error%20%20%0D%0A%20%20%20%20%2A%20change%20defaults%20%20%0D%0A-%20Fix%20azeroth%20world%20bosses%20not%20having%20icon%20and%20not%20loading%20on%20forever%20%20%0D%0A"
-folders = ["DBM-Azeroth", "DBM-Raids-Vanilla"]
+download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Vanilla/releases/assets/781663122"
+date_published = "2026-11-23T05:26:02Z"
+version = "r837"
+changelog_url = "data:,%23%20DBM%20-%20Vanilla%20and%20Season%20of%20Discovery%0D%0A%0D%0A%23%23%20%5Br837%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/tree/r837%29%20%282026-11-23%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/compare/r836...r837%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Vanilla/releases%29%0D%0A%0D%0A-%20BRD%20raid%20update%20to%20now%20make%20heavy%20use%20of%20aura%20sounds%20since%20it%20lacks%20timeline%20events%20and%20old%20CLEU%20features%20gone%20%20%0D%0A"
+folders = [
+    "DBM-Azeroth",
+    "DBM-Raids-Vanilla",
+]
 
 [package.options]
 any_flavour = false
@@ -128,7 +131,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Cataclysm/releas
 date_published = "2026-10-14T19:44:12Z"
 version = "r264"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28Cata%29%0D%0A%0D%0A%23%23%20%5Br264%5D%28https%3A//github.com/DeadlyBossMods/DBM-Cataclysm/tree/r264%29%20%282026-10-14%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Cataclysm/compare/r263...r264%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Cataclysm/releases%29%0D%0A%0D%0A-%20forgot%20to%20actually%20add%2012.1.5%20toc%20%20%0D%0A-%20tweaks%20%20%0D%0A"
-folders = ["DBM-Raids-Cata", "DBM-Cataclysm"]
+folders = [
+    "DBM-Raids-Cata",
+    "DBM-Cataclysm",
+]
 
 [package.options]
 any_flavour = false
@@ -146,7 +152,11 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-MoP/releases/ass
 date_published = "2026-10-14T19:38:59Z"
 version = "r192"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28MoP%29%0D%0A%0D%0A%23%23%20%5Br192%5D%28https%3A//github.com/DeadlyBossMods/DBM-MoP/tree/r192%29%20%282026-10-14%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-MoP/compare/r191...r192%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-MoP/releases%29%0D%0A%0D%0A-%20forgot%20to%20actually%20add%2012.1.5%20toc%20%20%0D%0A"
-folders = ["DBM-Pandaria", "DBM-Raids-MoP", "DBM-Scenario-MoP"]
+folders = [
+    "DBM-Pandaria",
+    "DBM-Raids-MoP",
+    "DBM-Scenario-MoP",
+]
 
 [package.options]
 any_flavour = false
@@ -178,10 +188,10 @@ slug = "deadlybossmods/dbm-pvp"
 name = "DBM-PvP"
 description = "This mod adds support for PvP battlegrounds and arena to Deadly Boss Mods."
 url = "https://github.com/DeadlyBossMods/DBM-PvP"
-download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-PvP/releases/assets/654184655"
-date_published = "2026-10-18T18:34:55Z"
-version = "r194"
-changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20PvP%0D%0A%0D%0A%23%23%20%5Br194%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/tree/r194%29%20%282026-10-18%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/compare/r193...r194%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/releases%29%0D%0A%0D%0A-%20Fix%20and%20close%20https%3A//github.com/DeadlyBossMods/DBM-PvP/issues/173%20%20%0D%0A-%20update%20legacy%20CI%20%20%0D%0A"
+download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-PvP/releases/assets/800102830"
+date_published = "2026-11-27T10:50:29Z"
+version = "r197"
+changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20PvP%0D%0A%0D%0A%23%23%20%5Br197%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/tree/r197%29%20%282026-11-27%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/compare/r196...r197%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-PvP/releases%29%0D%0A%0D%0A-%20Prefix%20shared%20timers%20with%20%5BDBM-PvP%5D%20%28%23187%29%20%20%0D%0A-%20Show%20exact%20capture%2C%20flag%20and%20start%20timers%20on%20Forever%20%28%23186%29%20%20%0D%0A-%20Use%20the%20core%20quest%20turn-in%20object%20in%20Alterac%20Valley%20%28%23185%29%20%20%0D%0A-%20Update%20RU%20locale%20%28%23182%29%20%20%0D%0A-%20Automatic%20Alterac%20Valley%20quest%20turn-ins%20on%20Forever%20%28%23184%29%20%20%0D%0A%20%20%20%20Co-authored-by%3A%20Claude%20Opus%205.5%20%3Cnoreply%40anthropic.com%3E%20%20%0D%0A-%20Fix%20Darkspear%20Islands%20flag%20and%20win%20timers%20with%20four%20bases%20%28%23183%29%20%20%0D%0A%20%20%20%20Co-authored-by%3A%20Claude%20Opus%205.5%20%3Cnoreply%40anthropic.com%3E%20%20%0D%0A-%20small%20tweak%20%20%0D%0A"
 folders = ["DBM-PvP"]
 
 [package.options]
@@ -200,7 +210,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Legion/releases/
 date_published = "2026-10-26T17:34:07Z"
 version = "r69"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28Legion%29%0D%0A%0D%0A%23%23%20%5Br69%5D%28https%3A//github.com/DeadlyBossMods/DBM-Legion/tree/r69%29%20%282026-10-26%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Legion/compare/r68...r69%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Legion/releases%29%0D%0A%0D%0A-%20Strip%20hudmap%20usage/notes%20%20%0D%0A-%20Update%20tocs%20for%2012.1.7%20ptr%20%20%0D%0A"
-folders = ["DBM-BrokenIsles", "DBM-Raids-Legion"]
+folders = [
+    "DBM-BrokenIsles",
+    "DBM-Raids-Legion",
+]
 
 [package.options]
 any_flavour = false
@@ -218,7 +231,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-WoD/releases/ass
 date_published = "2026-10-26T17:33:47Z"
 version = "r99"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28WoD%29%0D%0A%0D%0A%23%23%20%5Br99%5D%28https%3A//github.com/DeadlyBossMods/DBM-WoD/tree/r99%29%20%282026-10-26%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-WoD/compare/r98...r99%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-WoD/releases%29%0D%0A%0D%0A-%20Strip%20hudmap%20usage/notes%20%20%0D%0A-%20Update%20tocs%20for%2012.1.7%20ptr%20%20%0D%0A-%20update%20legacy%20CI%20%20%0D%0A"
-folders = ["DBM-Raids-WoD", "DBM-Draenor"]
+folders = [
+    "DBM-Raids-WoD",
+    "DBM-Draenor",
+]
 
 [package.options]
 any_flavour = false
@@ -232,28 +248,28 @@ slug = "deadlybossmods/dbm-dungeons"
 name = "DBM-Dungeons"
 description = "This mod will add support for 5 man Dungeons and World Events, spanning Classic all the way to Dragonflight, to Deadly Boss Mods (DBM)."
 url = "https://github.com/DeadlyBossMods/DBM-Dungeons"
-download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Dungeons/releases/assets/738248322"
-date_published = "2026-11-12T05:39:38Z"
-version = "r272"
-changelog_url = "data:,%23%20DBM%20-%20Dungeons%2C%20Delves%2C%20%26%20Events%0D%0A%0D%0A%23%23%20%5Br272%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/tree/r272%29%20%282026-11-11%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/compare/r271...r272%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/releases%29%0D%0A%0D%0A-%20Fix%20bug%20causing%20cookie%20not%20to%20work%20in%20forever%20%20%0D%0A-%20refactor%3A%20use%20core%20encounter%20locales%20%28%23653%29%20%20%0D%0A-%20Fix%20encounter%20IDs%20for%20Classic%20dungeons%20on%20Forever%20%28%23652%29%20%20%0D%0A%20%20%20%20IDs%20from%20Forever%27s%20DungeonEncounter%20table%2C%20verified%20in%20game%20for%20multiple%20%20%0D%0A%20%20%20%20low-level%20dungeons.%20%20%0D%0A%20%20%20%20Co-authored-by%3A%20Claude%20Opus%205.5%20%3Cnoreply%40anthropic.com%3E%20%20%0D%0A-%20Forever%20models%202%20%28%23651%29%20%20%0D%0A%20%20%20%20Forever%20models%202%20%20%0D%0A-%20Forever%20models%20%28%23649%29%20%20%0D%0A%20%20%20%20Forever%20models%20%20"
+download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Dungeons/releases/assets/853791174"
+date_published = "2026-12-09T04:50:09Z"
+version = "r274"
+changelog_url = "data:,%23%20DBM%20-%20Dungeons%2C%20Delves%2C%20%26%20Events%0D%0A%0D%0A%23%23%20%5Br274%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/tree/r274%29%20%282026-12-09%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/compare/r273...r274%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Dungeons/releases%29%0D%0A%0D%0A-%20nitpick%2C%20but%20train%20auto%20localization%20to%20actually%20care%20about%20placement%20%20%0D%0A-%20Add%204%20new%20bosses%20added%20in%20todays%20forever%20build%20%20%0D%0A-%20Update%20localization.ru.lua%20%28%23684%29%20%20%0D%0A-%20Season%202%20dungeon%20templating%20prep%20%20%0D%0A-%20toc%20updates%20%20%0D%0A-%20scafold%20new%20content%20in%2012.2%20%20%0D%0A-%20Fix%20CoS%20gossip%20options%20not%20being%20visible%20%20%0D%0A-%20Merge%20pull%20request%20%23681%20from%20Timo425%3Afix-herod-whirlwind%20%20%0D%0A%20%20%20%20Herod%3A%20fix%20Whirlwind%20handler%20checking%20Enrage%27s%20spell%20ID%20%20%0D%0A-%20Herod%3A%20fix%20Whirlwind%20handler%20checking%20Enrage%27s%20spell%20ID%20%20%0D%0A%20%20%20%20The%20Whirlwind%20branch%20tested%208269%20%28Enrage%29%20instead%20of%208989%2C%20so%20Whirlwind%20showed%20%20%0D%0A%20%20%20%20no%20warning%20and%20didn%27t%20restart%20its%20timer%2C%20while%20Enrage%20showed%20the%20Whirlwind%20%20%0D%0A%20%20%20%20announce%20and%20restarted%20it.%20Its%20option%20check%20also%20read%20SpecWarn8269run%2C%20which%20%20%0D%0A%20%20%20%20doesn%27t%20exist%2C%20so%20the%20run-away%20warning%20never%20showed%20even%20when%20enabled.%20%20%0D%0A-%20update%20pkgmeta%20%20%0D%0A"
 folders = [
-    "DBM-Party-Forever",
-    "DBM-Party-Midnight",
-    "DBM-Party-Vanilla",
-    "DBM-Party-MoP",
-    "DBM-Delves-WarWithin",
-    "DBM-Party-Dragonflight",
-    "DBM-Party-BfA",
+    "DBM-Party-BC",
     "DBM-Challenges",
     "DBM-WorldEvents",
-    "DBM-Party-WotLK",
+    "DBM-Party-Dragonflight",
     "DBM-Party-Shadowlands",
-    "DBM-Party-Cataclysm",
-    "DBM-Delves-Midnight",
-    "DBM-Party-Legion",
-    "DBM-Party-WarWithin",
+    "DBM-Party-Midnight",
+    "DBM-Delves-WarWithin",
+    "DBM-Party-WotLK",
+    "DBM-Party-Vanilla",
     "DBM-Party-WoD",
-    "DBM-Party-BC",
+    "DBM-Party-Forever",
+    "DBM-Party-Legion",
+    "DBM-Party-MoP",
+    "DBM-Party-Cataclysm",
+    "DBM-Party-BfA",
+    "DBM-Party-WarWithin",
+    "DBM-Delves-Midnight",
 ]
 
 [package.options]
@@ -326,7 +342,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-BfA/releases/ass
 date_published = "2026-10-14T19:42:26Z"
 version = "r51"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28BfA%29%0D%0A%0D%0A%23%23%20%5Br51%5D%28https%3A//github.com/DeadlyBossMods/DBM-BfA/tree/r51%29%20%282026-10-14%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-BfA/compare/r50...r51%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-BfA/releases%29%0D%0A%0D%0A-%20forgot%20to%20actually%20add%2012.1.5%20toc%20%20%0D%0A"
-folders = ["DBM-Raids-BfA", "DBM-BfA"]
+folders = [
+    "DBM-Raids-BfA",
+    "DBM-BfA",
+]
 
 [package.options]
 any_flavour = false
@@ -340,10 +359,10 @@ slug = "kemayo/wow-handynotes-shadowlandstreasures"
 name = "wow-handynotes-shadowlandstreasures"
 description = "World of Warcraft addon to tell you where treasures are in Shadowlands (requires HandyNotes)"
 url = "https://github.com/kemayo/wow-handynotes-shadowlandstreasures"
-download_url = "https://api.github.com/repos/kemayo/wow-handynotes-shadowlandstreasures/releases/assets/534803340"
-date_published = "2026-08-29T05:25:52Z"
-version = "v101"
-changelog_url = "data:,%23%23%20Changed%20in%20v101%0D%0A%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20When%20Blizzard%27s%20own%20map%20pin%20already%20shows%20extra%20content%2C%20the%20plugin%20now%20attaches%20its%20tooltip%20below%20instead%20of%20showing%20nothing%0D%0A%0D%0A"
+download_url = "https://api.github.com/repos/kemayo/wow-handynotes-shadowlandstreasures/releases/assets/830089379"
+date_published = "2026-12-04T02:26:03Z"
+version = "v102"
+changelog_url = "data:,%23%23%20Changed%20in%20v102%0D%0A%0D%0A%2A%20Updated%20for%2012.1.7%0D%0A%2A%20Revendreth%3A%20change%20the%20requirements%20for%20Amalgamation%20of%20Filth%0D%0A%2A%20Revendreth%3A%20note%20that%20the%20Impressionable%20Gorger%20Spawn%20leads%20to%20a%20mount%0D%0A%2A%20Maw%3A%20fix%20Valis%20the%20Cruel%20coords%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20Fixed%20rares%20with%20only%20shared%20loot%20vanishing%20once%20their%20achievement%20was%20done%0D%0A%20%20%20%20%2A%20Fixed%20rares%20that%20drop%20mounts%2C%20toys%20or%20pets%20sometimes%20showing%20as%20less%20notable%0D%0A%20%20%20%20%2A%20Fixed%20routes%20for%20related%20points%20being%20drawn%20once%20per%20point%2C%20and%20minimap%20routes%20being%20drawn%20in%20the%20wrong%20place%0D%0A%20%20%20%20%2A%20Fixed%20calendar-based%20requirements%20reading%20the%20wrong%20month%0D%0A%20%20%20%20%2A%20Fixed%20points%20not%20refreshing%20when%20an%20addon%20restriction%20lifted%0D%0A%20%20%20%20%2A%20Fixed%20waypoints%20for%20related%20points%20sometimes%20sorting%20wrongly%20or%20erroring%0D%0A%20%20%20%20%2A%20Update%20Krowi_WorldMapButtons-1.4%20to%20v11%0D%0A%20%20%20%20%2A%20Achievement%20rewards%20now%20show%20your%20progress%0D%0A%20%20%20%20%2A%20Requirement%20text%20shows%20%22or%22%20groups%20as%20alternatives%0D%0A%20%20%20%20%2A%20Translation%20support%20for%20the%20map%20button%20menu%2C%20options%2C%20and%20loot%20tooltips%0D%0A%20%20%20%20%2A%20Performance%20improvements%20when%20refreshing%20maps%0D%0A%20%20%20%20%2A%20Avoid%20a%20secret%20error%20when%20checking%20for%20vehicle%20status%0D%0A%20%20%20%20%2A%20Don%27t%20duplicate%20some%20tooltip%20lines%20when%20showing%20certain%20types%20of%20related%20point%0D%0A%0D%0A"
 folders = ["HandyNotes_ShadowlandsTreasures"]
 
 [package.options]
@@ -358,10 +377,10 @@ slug = "legacy-of-sylvanaar/prat-3-0"
 name = "prat-3-0"
 description = "Prat-3.0 is a chat enhancement addon for world of warcraft"
 url = "https://github.com/Legacy-of-Sylvanaar/prat-3-0"
-download_url = "https://api.github.com/repos/Legacy-of-Sylvanaar/prat-3-0/releases/assets/723860773"
-date_published = "2026-11-08T12:24:00Z"
-version = "3.9.117"
-changelog_url = "data:,%23%20Prat%203.0%0D%0A%0D%0A%23%23%20%5B3.9.117%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/tree/3.9.117%29%20%282026-11-08%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/compare/3.9.116...3.9.117%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/releases%29%0D%0A%0D%0A-%20Toc%20cleanup%20and%20bump%20%20%0D%0A-%20Forever%3A%20Tell%20Target%20fix.%20Fixes%20%23359%20%20%0D%0A"
+download_url = "https://api.github.com/repos/Legacy-of-Sylvanaar/prat-3-0/releases/assets/808130175"
+date_published = "2026-11-29T11:22:22Z"
+version = "3.9.119"
+changelog_url = "data:,%23%20Prat%203.0%0D%0A%0D%0A%23%23%20%5B3.9.119%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/tree/3.9.119%29%20%282026-11-29%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/compare/3.9.118...3.9.119%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/Legacy-of-Sylvanaar/prat-3-0/releases%29%0D%0A%0D%0A-%20Escape%20timestamp%20matcher%20properly.%20Fixes%20%23394%20%20%0D%0A"
 folders = ["Prat-3.0"]
 
 [package.options]
@@ -394,10 +413,10 @@ slug = "kemayo/wow-handynotes-dragonflight"
 name = "wow-handynotes-dragonflight"
 description = "World of Warcraft addon to tell you where treasures are in the Dragon Isles (requires HandyNotes)"
 url = "https://github.com/kemayo/wow-handynotes-dragonflight"
-download_url = "https://api.github.com/repos/kemayo/wow-handynotes-dragonflight/releases/assets/534803339"
-date_published = "2026-08-29T05:25:51Z"
-version = "v82"
-changelog_url = "data:,%23%23%20Changed%20in%20v82%0D%0A%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20When%20Blizzard%27s%20own%20map%20pin%20already%20shows%20extra%20content%2C%20the%20plugin%20now%20attaches%20its%20tooltip%20below%20instead%20of%20showing%20nothing%0D%0A%0D%0A"
+download_url = "https://api.github.com/repos/kemayo/wow-handynotes-dragonflight/releases/assets/830088891"
+date_published = "2026-12-04T02:25:51Z"
+version = "v83"
+changelog_url = "data:,%23%23%20Changed%20in%20v83%0D%0A%0D%0A%2A%20Updated%20for%2012.1.7%0D%0A%2A%20Thaldraszus%3A%20add%20Zal%27kir%20the%20Chosen%20and%20Temporal%20Investi-gator%0D%0A%2A%20Forbidden%20Reach%3A%20add%20the%20loot%20for%20Loot%20Specialist...%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20Fixed%20rares%20with%20only%20shared%20loot%20vanishing%20once%20their%20achievement%20was%20done%0D%0A%20%20%20%20%2A%20Fixed%20rares%20that%20drop%20mounts%2C%20toys%20or%20pets%20sometimes%20showing%20as%20less%20notable%0D%0A%20%20%20%20%2A%20Fixed%20routes%20for%20related%20points%20being%20drawn%20once%20per%20point%2C%20and%20minimap%20routes%20being%20drawn%20in%20the%20wrong%20place%0D%0A%20%20%20%20%2A%20Fixed%20calendar-based%20requirements%20reading%20the%20wrong%20month%0D%0A%20%20%20%20%2A%20Fixed%20points%20not%20refreshing%20when%20an%20addon%20restriction%20lifted%0D%0A%20%20%20%20%2A%20Fixed%20waypoints%20for%20related%20points%20sometimes%20sorting%20wrongly%20or%20erroring%0D%0A%20%20%20%20%2A%20Update%20Krowi_WorldMapButtons-1.4%20to%20v11%0D%0A%20%20%20%20%2A%20Achievement%20rewards%20now%20show%20your%20progress%0D%0A%20%20%20%20%2A%20Requirement%20text%20shows%20%22or%22%20groups%20as%20alternatives%0D%0A%20%20%20%20%2A%20Translation%20support%20for%20the%20map%20button%20menu%2C%20options%2C%20and%20loot%20tooltips%0D%0A%20%20%20%20%2A%20Performance%20improvements%20when%20refreshing%20maps%0D%0A%20%20%20%20%2A%20Avoid%20a%20secret%20error%20when%20checking%20for%20vehicle%20status%0D%0A%20%20%20%20%2A%20Don%27t%20duplicate%20some%20tooltip%20lines%20when%20showing%20certain%20types%20of%20related%20point%0D%0A%0D%0A"
 folders = ["HandyNotes_DragonflightTreasures"]
 
 [package.options]
@@ -416,7 +435,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-Shadowlands/rele
 date_published = "2026-10-14T19:42:08Z"
 version = "r33"
 changelog_url = "data:,%23%20%3CDBM%20Mod%3E%20Raids%20%28SL%29%0D%0A%0D%0A%23%23%20%5Br33%5D%28https%3A//github.com/DeadlyBossMods/DBM-Shadowlands/tree/r33%29%20%282026-10-14%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-Shadowlands/compare/r32...r33%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-Shadowlands/releases%29%0D%0A%0D%0A-%20forgot%20to%20actually%20add%2012.1.5%20toc%20%20%0D%0A"
-folders = ["DBM-Shadowlands", "DBM-Raids-Shadowlands"]
+folders = [
+    "DBM-Shadowlands",
+    "DBM-Raids-Shadowlands",
+]
 
 [package.options]
 any_flavour = false
@@ -434,7 +456,10 @@ download_url = "https://api.github.com/repos/tullamods/OmniCC/releases/assets/32
 date_published = "2025-12-14T21:07:04Z"
 version = "11.2.8"
 changelog_url = "data:,%23%20OmniCC%20Changelog%0D%0A%0D%0A%23%23%2011.2.8%0D%0A%0D%0A%2A%20Updated%20TOCs%20for%2011.2.7%2C%205.5.3%2C%203.8.0%2C%202.5.2%2C%20and%201.5.8%0D%0A%0D%0A%23%23%2011.2.7%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2011.2.5%20and%205.5.1%0D%0A%0D%0A%23%23%2011.2.6%0D%0A%0D%0A%2A%20The%20Cooldown%20Timer%20Offset%20option%20should%20work%20again.%0D%0A%2A%20Added%20an%20additional%20guard%20to%20hopefully%20prevent%20instances%20of%20the%20Attempt%20to%20call%20method%20%27RemoveCooldown%27%20error%0D%0A%2A%20Resolved%20the%20%27Attempted%20to%20release%20inactive%20object%27%20error%20for%20the%20Shine%20and%20Flare%20effects.%0D%0A%0D%0A%23%23%2011.2.5%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2011.2.0%20%28thanks%20Hollicsh%29%0D%0A%0D%0A%23%23%2011.2.4%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2011.1.7%20and%205.5.0%0D%0A%0D%0A%23%23%2011.2.3%0D%0A%0D%0A%2A%20Fix%20an%20error%20that%20could%20appear%20when%20hiding%20flare%20finish%20effect.%0D%0A%0D%0A%23%23%2011.2.2%0D%0A%0D%0A%2A%20Added%20a%20more%20agressive%20disable%20for%20cooldown%20text%20to%20handle%20flickering%20issues.%0D%0A%0D%0A%23%23%2011.2.1%0D%0A%0D%0A%2A%20Fix%20%60/omnicc%60%20not%20showing%20the%20options%20menu%2C%0D%0A%0D%0A%23%23%2011.2.0%0D%0A%0D%0A%2A%20OmniCC%20will%20now%20disable%20Blizzard%27s%20default%20cooldown%20text%20implementation%20text%0D%0A%20%20on%20all%20cooldowns%20by%20default.%20You%20can%20toggle%20this%20behavior%20via%20the%20new%20%60/occ%20blizzard%60%0D%0A%20%20slash%20command.%0D%0A%0D%0A%23%23%2011.1.0%0D%0A%0D%0A%2A%20%28Retail%29%20OmniCC%20will%20now%20check%20GetHideCountdownNumbers%20and%20skip%20displaying%20text%20where%20the%20value%20is%20set%20to%20false.%0D%0A%20%20This%20should%20prevent%20double%20text.%0D%0A%0D%0A%23%23%2011.0.8%0D%0A%0D%0A%2A%20Update%20TOCs%20for%201.15.7%0D%0A%0D%0A%23%23%2011.0.7%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2011.1.0%2C%204.4.2%20and%201.15.6%0D%0A%0D%0A%23%23%2011.0.6%0D%0A%0D%0A%2A%20Fix%20another%20nil%20value%20error%0D%0A%0D%0A%23%23%2011.0.5%0D%0A%0D%0A%2A%20Fix%20an%20error%20that%20could%20ocurr%20when%20updating%20timer%20settings%20while%20active%20timers%20are%20present%0D%0A%0D%0A%23%23%2011.0.4%0D%0A%0D%0A%2A%20Update%20TOCs%0D%0A%2A%20Update%20cooldown%20calculations%0D%0A%2A%20Add%20typings%0D%0A%0D%0A%23%23%2011.0.3%0D%0A%0D%0A%2A%20Add%20modRate%20to%20display%20duration%20calculations%0D%0A%2A%20Update%20TOCs%0D%0A%0D%0A%23%23%2011.0.2%0D%0A%0D%0A%2A%20Fixed%20bug%20in%20PreviewDialog%20that%20caused%20some%20effects%20not%20to%20show%0D%0A%2A%20Update%20TOCs%0D%0A%0D%0A%23%23%2011.0.1%0D%0A%0D%0A%2A%20Increase%20cooldown%20text%20frame%20level%0D%0A%0D%0A%23%23%2011.0.0%0D%0A%0D%0A%2A%20Fix%20an%20error%20when%20attempting%20to%20display%20the%20cooldown%20preview%20frame%0D%0A%2A%20Update%20TOCs%0D%0A%0D%0A%23%23%2010.2.9%0D%0A%0D%0A%2A%20Add%20an%20additional%20check%20for%20forbidden%20frames%0D%0A%0D%0A%23%23%2010.2.8%0D%0A%0D%0A%2A%20Update%20TOCs%0D%0A%0D%0A%23%23%2010.2.7%0D%0A%0D%0A%2A%20Update%20TOCs%0D%0A%2A%20Preliminary%20War%20Within%20support%0D%0A%0D%0A%23%23%2010.2.6%0D%0A%0D%0A%2A%20Update%20TOCs%0D%0A%0D%0A%23%23%2010.2.5%0D%0A%0D%0A%2A%20Updated%20Russian%20translation%20%28thanks%20to%20%5BHollicsh%5D%28https%3A//github.com/Hollicsh%29%29%0D%0A%0D%0A%23%23%2010.2.4%0D%0A%0D%0A%2A%20Updated%20Portuguese%20translation%20%28thanks%20to%20%5Banon1231823%5D%28https%3A//github.com/anon1231823%29%29%0D%0A%0D%0A%23%23%2010.2.3%0D%0A%0D%0A%2A%20Update%20TOCs%20for%201.15.1%0D%0A%0D%0A%23%23%2010.2.2%0D%0A%0D%0A%23%23%23%20Thank%20you%20to%20%5Banon1231823%5D%28https%3A//github.com/anon1231823%29%20for%20these%20contributions%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.2.5%0D%0A%2A%20Updated%20French%2C%20Portuguese%2C%20and%20Spanish%20translations%0D%0A%0D%0A%23%23%2010.2.1%0D%0A%0D%0A%2A%20Update%20TOCs%20for%201.15.0%0D%0A%0D%0A%23%23%2010.2.0%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.2.0%0D%0A%0D%0A%23%23%2010.1.2%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.1.7%20and%201.14.4%0D%0A%2A%20Add%20Multi%20Action%20Burs%20to%20the%20default%20Action%20Bars%20rule%0D%0A%0D%0A%23%23%2010.1.1%0D%0A%0D%0A%2A%20Update%20TOCs%20for%203.4.3%0D%0A%0D%0A%23%23%2010.1.0%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.1.0%0D%0A%0D%0A%23%23%2010.0.5%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.0.7%0D%0A%0D%0A%23%23%2010.0.4%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.0.5%0D%0A%0D%0A%23%23%2010.0.3%0D%0A%0D%0A%2A%20Update%20TOCs%20for%203.4.1%0D%0A%0D%0A%23%23%2010.0.2%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.0.2%0D%0A%2A%20NOTE%3A%20OmniCC%27s%20options%20menu%20is%20now%20no%20longer%20a%20part%20of%20the%20main%20options%20menu%2C%0D%0A%20%20to%20avoid%20issues%20introduced%20with%20Dragonflight%27s%20UI%20changes.%20To%20bring%20up%20the%0D%0A%20%20options%20menu%2C%20use%20either%20the%20/omnicc%20or%20/occ%20slash%20commands.%0D%0A%0D%0A%23%23%2010.0.1%0D%0A%0D%0A%2A%20Tagging%20as%20release%0D%0A%0D%0A%23%23%2010.0.0%0D%0A%0D%0A%2A%20Update%20TOCs%20for%2010.0.0%0D%0A%0D%0A%23%23%209.2.1%0D%0A%0D%0A%2A%20Updated%20TOCs%20for%209.2.5%2C%203.4.0%2C%202.5.4%2C%20and%201.14.3.%0D%0A%0D%0A%23%23%209.2.0%0D%0A%0D%0A%2A%20Updated%20TOCs%20for%209.2.0%2C%202.5.3%2C%20and%201.14.2%0D%0A%0D%0A%23%23%209.1.6%0D%0A%0D%0A%2A%20Whoops%2C%20I%20forgot%20that%209.1.5%20introduced%20a%20new%20Maximum%20Cooldown%20Duration%20setting%20%28thanks%20Lyrex%29%0D%0A%2A%20Setting%20the%20maximum%20duration%20slider%20to%200%20will%20enable%20cooldowns%20of%20any%20duration%0D%0A%2A%20Adjusted%20default%20for%20max%20duration%20to%20be%200%20instead%20of%20600%0D%0A%0D%0A%23%23%209.1.5%0D%0A%0D%0A%2A%20TOC%20updates%20for%201.14.1%20and%209.1.5%0D%0A%0D%0A%23%23%209.1.0%0D%0A%0D%0A%2A%20TOC%20updates%20for%20WoW%209.1.0%0D%0A%0D%0A%23%23%209.0.10%0D%0A%0D%0A%2A%20Update%20TOCs%20for%20Burning%20Crusade%20Classic%0D%0A%0D%0A%23%23%209.0.9%0D%0A%0D%0A%2A%20Update%20TOCs%20for%201.13.7%0D%0A%0D%0A%23%23%209.0.8%0D%0A%0D%0A%2A%20The%20cooldown%20opacity%20setting%20is%20now%20only%20applied%20when%20set%20at%20an%20opacity%20value%20under%20100%25%0D%0A%2A%20Update%20TOCs%20values%20for%209.0.5%0D%0A%0D%0A%23%23%209.0.7%0D%0A%0D%0A%2A%20Updated%20Korean%20translation%20%28thanks%2C%20WetU%29%0D%0A%2A%20Updated%20Russian%20translation%20%28thanks%20mone-ennen%29%0D%0A%2A%20Fixed%20an%20issue%20when%20upgrading%20from%20OmniCC%20versions%20prior%20to%208.1%20or%20so%0D%0A%2A%20Added%20a%20setting%20to%20disable%20auto%20disabling%20of%20blizzard%20cooldown%20text%20%60/run%20OmniCC.db.global.disableBlizzardCooldownText%20%3D%20false%3B%20ReloadUI%28%29%60%0D%0A%0D%0A%23%23%209.0.6%0D%0A%0D%0A%2A%20Replaced%20the%20Draw%20Cooldown%20Swipes%20with%20a%20Cooldown%20Opacity%20slider%0D%0A%2A%20Updated%20Russian%20Localization%20%28thanks%2C%20Artur91425%29%0D%0A%0D%0A%23%23%209.0.5%0D%0A%0D%0A%2A%20Update%20TOCs%20for%201.13.6%0D%0A%2A%20Add%20a%20nil%20check%20when%20deciding%20to%20hide%20cooldown%20spirals%20or%20not%0D%0A%2A%20Build%20process%20updates%0D%0A%0D%0A%23%23%209.0.4%0D%0A%0D%0A%2A%20Updated%20TOCs%20for%209.0.2%0D%0A%0D%0A%23%23%209.0.3%0D%0A%0D%0A%2A%20Fix%20cases%20where%20cooldowns%20may%20not%20properly%20refresh%0D%0A%0D%0A%23%23%209.0.2%0D%0A%0D%0A%2A%20Fixed%20an%20error%20for%20when%20OmniCC%20attempts%20to%20display%20configuration%20for%20rules%20with%20missing%20id%20values%0D%0A%0D%0A%23%23%209.0.1%0D%0A%0D%0A%2A%20Apply%20default%20rulesets%20only%20when%20a%20profile%20is%20first%20created.%20This%20fixes%20an%20issue%20with%20deleting%20the%20defaults.%0D%0A%0D%0A%23%23%209.0.0%0D%0A%0D%0A%2A%20Finish%20effects%20will%20now%20trigger%20immediately%20for%20cooldowns%20that%20are%20soon%20to%20complete%2C%20but%20were%20overridden%20by%20the%20GCD.%0D%0A%2A%20Added%20a%20new%20setting%2C%20Timer%20Offset%2C%20to%20adjust%20the%20end%20point%20for%20timers%20to%20account%20for%20things%20like%20spell%20queue%20windows%20and%20latency.%0D%0A%2A%20Added%20predefined%20rules%20for%20Action%20Bars%2C%20nameplates%2C%20and%20auras%0D%0A%2A%20Updated%20TOCs%20for%20the%20Shadowlands%20pre-patch%0D%0A%0D%0A%23%23%208.3.6%0D%0A%0D%0A%2A%20Deferred%20loading%20of%20OmniCC_Config%20until%20you%20either%20use%20/omnicc%20or%20click%20on%20it%20in%20interface%20options%0D%0A%2A%20Updated%20Ace3%20packages%20for%20compatibility%20with%20World%20of%20Warcraft%20Shadowlands%0D%0A"
-folders = ["OmniCC", "OmniCC_Config"]
+folders = [
+    "OmniCC",
+    "OmniCC_Config",
+]
 
 [package.options]
 any_flavour = false
@@ -452,7 +477,10 @@ download_url = "https://api.github.com/repos/DeadlyBossMods/DBM-BurningCrusade/r
 date_published = "2026-10-28T16:28:50Z"
 version = "r22"
 changelog_url = "data:,%23%20DBM%20-%20The%20Burning%20Crusade%20mods%0D%0A%0D%0A%23%23%20%5Br22%5D%28https%3A//github.com/DeadlyBossMods/DBM-BurningCrusade/tree/r22%29%20%282026-10-24%29%0D%0A%5BFull%20Changelog%5D%28https%3A//github.com/DeadlyBossMods/DBM-BurningCrusade/compare/r21...r22%29%20%5BPrevious%20Releases%5D%28https%3A//github.com/DeadlyBossMods/DBM-BurningCrusade/releases%29%0D%0A%0D%0A-%20Update%20Storm%20CD%20timer%20with%20variable%20duration%20gathered%20from%201000%20logs%20%28%2313%29%20%20%0D%0A-%20Update%20tocs%20for%2012.1.7%20ptr%20%20%0D%0A"
-folders = ["DBM-Raids-BC", "DBM-Outlands"]
+folders = [
+    "DBM-Raids-BC",
+    "DBM-Outlands",
+]
 
 [package.options]
 any_flavour = false
@@ -466,10 +494,10 @@ slug = "kemayo/wow-handynotes-warwithin"
 name = "wow-handynotes-warwithin"
 description = "World of Warcraft addon to tell you where treasures are in the War Within expansion (requires HandyNotes) "
 url = "https://github.com/kemayo/wow-handynotes-warwithin"
-download_url = "https://api.github.com/repos/kemayo/wow-handynotes-warwithin/releases/assets/534803410"
-date_published = "2026-08-29T05:25:57Z"
-version = "v112"
-changelog_url = "data:,%23%23%20Changed%20in%20v112%0D%0A%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20When%20Blizzard%27s%20own%20map%20pin%20already%20shows%20extra%20content%2C%20the%20plugin%20now%20attaches%20its%20tooltip%20below%20instead%20of%20showing%20nothing%0D%0A%0D%0A"
+download_url = "https://api.github.com/repos/kemayo/wow-handynotes-warwithin/releases/assets/830089437"
+date_published = "2026-12-04T02:26:04Z"
+version = "v113"
+changelog_url = "data:,%23%23%20Changed%20in%20v113%0D%0A%0D%0A%2A%20Updated%20for%2012.1.7%0D%0A%2A%20Bring%20in%20systems%20improvements%20from%20%5Bmy%20Midnight%20plugin%5D%28https%3A//www.curseforge.com/wow/addons/handynotes-midnight-treasures%29%2C%20notably%3A%0D%0A%20%20%20%20%2A%20Fixed%20rares%20with%20only%20shared%20loot%20vanishing%20once%20their%20achievement%20was%20done%0D%0A%20%20%20%20%2A%20Fixed%20rares%20that%20drop%20mounts%2C%20toys%20or%20pets%20sometimes%20showing%20as%20less%20notable%0D%0A%20%20%20%20%2A%20Fixed%20routes%20for%20related%20points%20being%20drawn%20once%20per%20point%2C%20and%20minimap%20routes%20being%20drawn%20in%20the%20wrong%20place%0D%0A%20%20%20%20%2A%20Fixed%20calendar-based%20requirements%20reading%20the%20wrong%20month%0D%0A%20%20%20%20%2A%20Fixed%20points%20not%20refreshing%20when%20an%20addon%20restriction%20lifted%0D%0A%20%20%20%20%2A%20Fixed%20waypoints%20for%20related%20points%20sometimes%20sorting%20wrongly%20or%20erroring%0D%0A%20%20%20%20%2A%20Update%20Krowi_WorldMapButtons-1.4%20to%20v11%0D%0A%20%20%20%20%2A%20Achievement%20rewards%20now%20show%20your%20progress%0D%0A%20%20%20%20%2A%20Requirement%20text%20shows%20%22or%22%20groups%20as%20alternatives%0D%0A%20%20%20%20%2A%20Translation%20support%20for%20the%20map%20button%20menu%2C%20options%2C%20and%20loot%20tooltips%0D%0A%20%20%20%20%2A%20Performance%20improvements%20when%20refreshing%20maps%0D%0A%20%20%20%20%2A%20Avoid%20a%20secret%20error%20when%20checking%20for%20vehicle%20status%0D%0A%20%20%20%20%2A%20Don%27t%20duplicate%20some%20tooltip%20lines%20when%20showing%20certain%20types%20of%20related%20point%0D%0A%0D%0A"
 folders = ["HandyNotes_WarWithin"]
 
 [package.options]
@@ -529,10 +557,10 @@ If you're looking to bulk import waypoints (to track achievements, etc), use the
 [B][U]Donations:[/U][/B]
 Some folks have asked for how they can donate money, and for many years I've enjoyed hearing about how my addons have helped other people enjoy World of Warcraft. If you would like to donate, I'd ask you to make a donation to the [URL="https://www.ccalliance.org/donate"]Colorectal Cancer Alliance[/URL], a worthy organisation that helped my sister immensely from her diagnosis through her final years. If you or a family member suspect you might have something not right in your butt, please have a doctor check it out. Colorectal cancer is one of the most preventable cancers in the world."""
 url = "https://www.wowinterface.com/downloads/info7032"
-download_url = "https://cdn.wowinterface.com/downloads/getfile.php?id=7032&d=1794062518&minion"
-date_published = "2026-11-07T14:41:58Z"
-version = "v4.4.1-release"
-changelog_url = "data:,%23%20Changelog%0D%0A%0D%0A%23%23%20v4.4.1%0D%0A%0D%0A%23%23%23%20Options%0D%0A%20%20-%20Fixed%3A%20after%20a%20search%20in%20the%20Settings%20panel%2C%20a%20key%20binding%20in%20combat%0D%0A%20%20%20%20failed%20with%20%22Interface%20action%20blocked%22%20%28blamed%20on%20TomTom%29.%20The%20TomTom%0D%0A%20%20%20%20pages%20now%20hold%20their%20own%20list%2C%20out%20of%20reach%20of%20the%20settings%20search.%0D%0A%20%20-%20Because%20of%20this%20fix%2C%20the%20settings%20search%20no%20longer%20finds%20TomTom%0D%0A%20%20%20%20options%2C%20and%20a%20gamepad%20cannot%20move%20into%20the%20TomTom%20pages.%20Type%0D%0A%20%20%20%20%60/tomtom%60%20to%20open%20them.%0D%0A%0D%0A%23%23%23%20Changes%20and%20fixes%0D%0A%20%20-%20%60/way%20arrow%20clear%60%20clears%20the%20waypoint%20from%20the%20crazy%20arrow.%0D%0A%20%20%20%20%60/way%20arrow%20remove%60%20removes%20the%20waypoint%20on%20the%20crazy%20arrow.%0D%0A%20%20-%20On%20retail%20and%20Forever%2C%20the%20player%20and%20cursor%20coordinates%20are%20in%20the%0D%0A%20%20%20%20header%20of%20the%20world%20map%2C%20on%20top%20of%20it.%0D%0A%0D%0A%23%23%20v4.4.0-beta%0D%0A%0D%0AThis%20beta%20changes%20most%20of%20the%20inner%20code%20of%20TomTom.%20Your%20waypoints%20and%0D%0Asettings%20stay.%20Please%20report%20problems.%0D%0A%0D%0A%23%23%23%20Options%0D%0A%20%20-%20The%20options%20are%20now%20in%20the%20Blizzard%20Settings%20panel.%20Type%20%60/tomtom%60%20to%0D%0A%20%20%20%20open%20them.%20The%20pages%20are%3A%20TomTom%20%28with%20a%20list%20of%20all%20features%29%2C%0D%0A%20%20%20%20Waypoint%20Arrow%2C%20Minimap%2C%20World%20Map%2C%20Coordinate%20Block%2C%20Quest%0D%0A%20%20%20%20Objectives%2C%20Paste%20window%2C%20Data%20Feed%20Options%20and%20Profiles.%0D%0A%20%20-%20Each%20feature%20turns%20on%20and%20off%20at%20once%2C%20with%20no%20%60/reload%60.%0D%0A%20%20-%20The%20two%20unused%20quest%20options%20%28click%20integration%20and%20its%20modifier%29%20are%0D%0A%20%20%20%20gone.%0D%0A%0D%0A%23%23%23%20Changes%20and%20fixes%0D%0A%20%20-%20The%20arrow%20and%20the%20coordinate%20block%20hide%20during%20pet%20battles%20on%20all%0D%0A%20%20%20%20clients%20that%20have%20pet%20battles%2C%20also%20Mists%20Classic.%0D%0A%20%20-%20%22Display%20waypoints%20from%20other%20zones%22%20works%20on%20the%20minimap.%20Minimap%0D%0A%20%20%20%20waypoints%20also%20show%20in%20the%20caves%20of%20their%20zone.%0D%0A%20%20-%20The%20quest%20objective%20waypoints%20work%20on%20retail%2C%20Forever%20and%20Mists%0D%0A%20%20%20%20Classic.%20A%20new%20%22Quest%20to%20follow%22%20setting%20chooses%20the%20quest%20where%20the%0D%0A%20%20%20%20client%20allows%20both%20options.%0D%0A%20%20-%20In%20gamepad%20mode%2C%20the%20world%20map%20pins%20and%20map%20click%20are%20off%2C%20to%20prevent%0D%0A%20%20%20%20errors%20on%20the%20world%20map.%0D%0A%20%20-%20The%20player%20and%20cursor%20coordinates%20show%20on%20the%20small%20and%20the%20maximized%0D%0A%20%20%20%20world%20map%20of%20the%20classic%20clients.%0D%0A%20%20-%20The%20cursor%20coordinates%20show%20%22---%22%20when%20the%20mouse%20is%20off%20the%20map.%0D%0A%20%20-%20%60/way%60%20with%20a%20zone%20name%20that%20has%20a%20parenthesis%2C%20a%20percent%20sign%20or%20a%20dot%0D%0A%20%20%20%20no%20longer%20causes%20an%20error%20or%20matches%20the%20wrong%20zone.%0D%0A%20%20-%20%22Send%20to%20battleground%22%20uses%20the%20instance%20chat%20channel.%0D%0A%20%20-%20The%20arrow%20scale%20sliders%20stop%20at%200.05%2C%20not%200.%0D%0A%20%20-%20Fixes%20for%20waypoint%20sharing%2C%20minimap%20pin%20updates%2C%20the%20data%20feeds%2C%20the%0D%0A%20%20%20%20themes%2C%20the%20tooltips%20and%20the%20paste%20export.%0D%0A%20%20-%20The%20quest%20waypoint%20no%20longer%20loops%20with%20WaypointUI.%0D%0A%0D%0A%23%23%23%20For%20addon%20authors%0D%0A%20%20-%20Public%20callbacks%3A%20%60TomTom.RegisterCallback%28owner%2C%20event%2C%20handler%29%60%20with%0D%0A%20%20%20%20%60WaypointAdded%60%2C%20%60WaypointRemoved%60%2C%20%60WaypointsReloaded%60%2C%0D%0A%20%20%20%20%60ArrowTargetChanged%60%2C%20%60ArrowThemeChanged%60%2C%20%60ArrowVisibilityChanged%60%20and%0D%0A%20%20%20%20%60ArrowSettingsApplied%60.%0D%0A%20%20-%20Feature%20suppression%3A%20%60TomTom%3ASuppressFeature%28owner%2C%20feature%29%60%20turns%20a%0D%0A%20%20%20%20TomTom%20feature%20off%20for%20one%20session%20without%20a%20change%20to%20the%20saved%0D%0A%20%20%20%20settings.%20Features%3A%20%60%22poi%22%60%20and%20%60%22arrow.setclosest%22%60.%0D%0A%20%20-%20%60AddWaypoint%60%20accepts%20%60source%60%20as%20another%20name%20for%20%60from%60.%0D%0A%20%20-%20%60ShowWaypoint%60%20and%20the%20arrow%20hijack%20API%20work%20again.%0D%0A%20%20-%20README.md%20documents%20the%20full%20public%20API.%20The%20methods%20that%20addons%20hook%0D%0A%20%20%20%20today%20still%20work."
+download_url = "https://cdn.wowinterface.com/downloads/getfile.php?id=7032&d=1796197293&minion"
+date_published = "2026-12-02T07:41:33Z"
+version = "v4.5.0-release"
+changelog_url = "data:,%23%20Changelog%0D%0A%0D%0A%23%23%20v4.5.0%0D%0A%0D%0A%23%23%23%20Waypoint%20arrow%0D%0A%20%20-%20New%20arrow%20theme%3A%20Modern%20purple.%20It%20is%20the%20Modern%20arrow%20with%20a%20purple%0D%0A%20%20%20%20fill%3A%20violet%20when%20you%20face%20the%20waypoint%2C%20magenta%20to%20the%20side%20and%0D%0A%20%20%20%20crimson%20behind.%20The%20arrival%20arrow%20is%20violet.%20Choose%20it%20on%20the%20Waypoint%0D%0A%20%20%20%20Arrow%20settings%20page.%0D%0A%20%20-%20New%20option%3A%20%22Hide%20during%20combat%22%20on%20the%20Waypoint%20Arrow%20settings%20page.%0D%0A%20%20%20%20The%20arrow%20hides%20when%20you%20enter%20combat%20and%20comes%20back%20when%20combat%0D%0A%20%20%20%20ends.%20It%20is%20off%20by%20default.%0D%0A%20%20-%20Fixed%3A%20during%20a%20pet%20battle%2C%20a%20new%20waypoint%20or%20a%20zone%20change%20showed%0D%0A%20%20%20%20the%20arrow%20again.%0D%0A%0D%0A%23%23%23%20Coordinate%20block%0D%0A%20%20-%20New%20option%3A%20%22Hide%20during%20combat%22%20on%20the%20Coordinate%20Block%20settings%0D%0A%20%20%20%20page.%20It%20is%20off%20by%20default.%0D%0A%0D%0A%23%23%23%20Other%0D%0A%20%20-%20Updated%20the%20TOC%20for%2012.1.7%20and%20removed%20the%20older%2012.x%20versions.%0D%0A%0D%0A%23%23%20v4.4.1%0D%0A%0D%0A%23%23%23%20Options%0D%0A%20%20-%20Fixed%3A%20after%20a%20search%20in%20the%20Settings%20panel%2C%20a%20key%20binding%20in%20combat%0D%0A%20%20%20%20failed%20with%20%22Interface%20action%20blocked%22%20%28blamed%20on%20TomTom%29.%20The%20TomTom%0D%0A%20%20%20%20pages%20now%20hold%20their%20own%20list%2C%20out%20of%20reach%20of%20the%20settings%20search.%0D%0A%20%20-%20Because%20of%20this%20fix%2C%20the%20settings%20search%20no%20longer%20finds%20TomTom%0D%0A%20%20%20%20options%2C%20and%20a%20gamepad%20cannot%20move%20into%20the%20TomTom%20pages.%20Type%0D%0A%20%20%20%20%60/tomtom%60%20to%20open%20them.%0D%0A%0D%0A%23%23%23%20Changes%20and%20fixes%0D%0A%20%20-%20%60/way%20arrow%20clear%60%20clears%20the%20waypoint%20from%20the%20crazy%20arrow.%0D%0A%20%20%20%20%60/way%20arrow%20remove%60%20removes%20the%20waypoint%20on%20the%20crazy%20arrow.%0D%0A%20%20-%20On%20retail%20and%20Forever%2C%20the%20player%20and%20cursor%20coordinates%20are%20in%20the%0D%0A%20%20%20%20header%20of%20the%20world%20map%2C%20on%20top%20of%20it.%0D%0A%0D%0A%23%23%20v4.4.0-beta%0D%0A%0D%0AThis%20beta%20changes%20most%20of%20the%20inner%20code%20of%20TomTom.%20Your%20waypoints%20and%0D%0Asettings%20stay.%20Please%20report%20problems.%0D%0A%0D%0A%23%23%23%20Options%0D%0A%20%20-%20The%20options%20are%20now%20in%20the%20Blizzard%20Settings%20panel.%20Type%20%60/tomtom%60%20to%0D%0A%20%20%20%20open%20them.%20The%20pages%20are%3A%20TomTom%20%28with%20a%20list%20of%20all%20features%29%2C%0D%0A%20%20%20%20Waypoint%20Arrow%2C%20Minimap%2C%20World%20Map%2C%20Coordinate%20Block%2C%20Quest%0D%0A%20%20%20%20Objectives%2C%20Paste%20window%2C%20Data%20Feed%20Options%20and%20Profiles.%0D%0A%20%20-%20Each%20feature%20turns%20on%20and%20off%20at%20once%2C%20with%20no%20%60/reload%60.%0D%0A%20%20-%20The%20two%20unused%20quest%20options%20%28click%20integration%20and%20its%20modifier%29%20are%0D%0A%20%20%20%20gone.%0D%0A%0D%0A%23%23%23%20Changes%20and%20fixes%0D%0A%20%20-%20The%20arrow%20and%20the%20coordinate%20block%20hide%20during%20pet%20battles%20on%20all%0D%0A%20%20%20%20clients%20that%20have%20pet%20battles%2C%20also%20Mists%20Classic.%0D%0A%20%20-%20%22Display%20waypoints%20from%20other%20zones%22%20works%20on%20the%20minimap.%20Minimap%0D%0A%20%20%20%20waypoints%20also%20show%20in%20the%20caves%20of%20their%20zone.%0D%0A%20%20-%20The%20quest%20objective%20waypoints%20work%20on%20retail%2C%20Forever%20and%20Mists%0D%0A%20%20%20%20Classic.%20A%20new%20%22Quest%20to%20follow%22%20setting%20chooses%20the%20quest%20where%20the%0D%0A%20%20%20%20client%20allows%20both%20options.%0D%0A%20%20-%20In%20gamepad%20mode%2C%20the%20world%20map%20pins%20and%20map%20click%20are%20off%2C%20to%20prevent%0D%0A%20%20%20%20errors%20on%20the%20world%20map.%0D%0A%20%20-%20The%20player%20and%20cursor%20coordinates%20show%20on%20the%20small%20and%20the%20maximized%0D%0A%20%20%20%20world%20map%20of%20the%20classic%20clients.%0D%0A%20%20-%20The%20cursor%20coordinates%20show%20%22---%22%20when%20the%20mouse%20is%20off%20the%20map.%0D%0A%20%20-%20%60/way%60%20with%20a%20zone%20name%20that%20has%20a%20parenthesis%2C%20a%20percent%20sign%20or%20a%20dot%0D%0A%20%20%20%20no%20longer%20causes%20an%20error%20or%20matches%20the%20wrong%20zone.%0D%0A%20%20-%20%22Send%20to%20battleground%22%20uses%20the%20instance%20chat%20channel.%0D%0A%20%20-%20The%20arrow%20scale%20sliders%20stop%20at%200.05%2C%20not%200.%0D%0A%20%20-%20Fixes%20for%20waypoint%20sharing%2C%20minimap%20pin%20updates%2C%20the%20data%20feeds%2C%20the%0D%0A%20%20%20%20themes%2C%20the%20tooltips%20and%20the%20paste%20export.%0D%0A%20%20-%20The%20quest%20waypoint%20no%20longer%20loops%20with%20WaypointUI.%0D%0A%0D%0A%23%23%23%20For%20addon%20authors%0D%0A%20%20-%20Public%20callbacks%3A%20%60TomTom.RegisterCallback%28owner%2C%20event%2C%20handler%29%60%20with%0D%0A%20%20%20%20%60WaypointAdded%60%2C%20%60WaypointRemoved%60%2C%20%60WaypointsReloaded%60%2C%0D%0A%20%20%20%20%60ArrowTargetChanged%60%2C%20%60ArrowThemeChanged%60%2C%20%60ArrowVisibilityChanged%60%20and%0D%0A%20%20%20%20%60ArrowSettingsApplied%60.%0D%0A%20%20-%20Feature%20suppression%3A%20%60TomTom%3ASuppressFeature%28owner%2C%20feature%29%60%20turns%20a%0D%0A%20%20%20%20TomTom%20feature%20off%20for%20one%20session%20without%20a%20change%20to%20the%20saved%0D%0A%20%20%20%20settings.%20Features%3A%20%60%22poi%22%60%20and%20%60%22arrow.setclosest%22%60.%0D%0A%20%20-%20%60AddWaypoint%60%20accepts%20%60source%60%20as%20another%20name%20for%20%60from%60.%0D%0A%20%20-%20%60ShowWaypoint%60%20and%20the%20arrow%20hijack%20API%20work%20again.%0D%0A%20%20-%20README.md%20documents%20the%20full%20public%20API.%20The%20methods%20that%20addons%20hook%0D%0A%20%20%20%20today%20still%20work."
 folders = ["TomTom"]
 
 [package.options]
@@ -596,9 +624,39 @@ install_time = "2026-11-09T14:42:46.772482814Z"
 
 [[version_log]]
 pkg_source = "git"
+pkg_id = "Details"
+version = "r3047.1b6a2e6f"
+install_time = "2026-12-05T06:05:50.936707404Z"
+
+[[version_log]]
+pkg_source = "git"
+pkg_id = "Details"
+version = "r3058.d9f34668"
+install_time = "2026-12-09T13:56:13.109573779Z"
+
+[[version_log]]
+pkg_source = "git"
 pkg_id = "TomTom"
 version = "r524.bc7ab3a"
 install_time = "2026-09-17T12:46:01.772488959Z"
+
+[[version_log]]
+pkg_source = "git"
+pkg_id = "ZSBT"
+version = "r470.14b927b"
+install_time = "2026-12-05T06:05:50.988773794Z"
+
+[[version_log]]
+pkg_source = "git"
+pkg_id = "ZSBT"
+version = "r475.b0bc489"
+install_time = "2026-12-09T13:56:13.1677526Z"
+
+[[version_log]]
+pkg_source = "git"
+pkg_id = "ZSBT"
+version = "r476.b275e68"
+install_time = "2026-12-10T10:37:34.339294496Z"
 
 [[version_log]]
 pkg_source = "git"
@@ -656,9 +714,15 @@ install_time = "2026-10-25T15:10:26.628795793Z"
 
 [[version_log]]
 pkg_source = "github"
+pkg_id = "1120247637"
+version = "v75"
+install_time = "2026-12-05T06:05:50.655479792Z"
+
+[[version_log]]
+pkg_source = "github"
 pkg_id = "1157501703"
 version = "v1.3.2"
-install_time = "2026-09-17T12:43:47.755526950Z"
+install_time = "2026-09-17T12:43:47.75552695Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -692,15 +756,21 @@ install_time = "2026-11-05T15:31:55.163876072Z"
 
 [[version_log]]
 pkg_source = "github"
+pkg_id = "181239755"
+version = "r837"
+install_time = "2026-12-05T06:05:50.724205054Z"
+
+[[version_log]]
+pkg_source = "github"
 pkg_id = "181239873"
 version = "r352"
-install_time = "2026-09-17T12:43:05.608914890Z"
+install_time = "2026-09-17T12:43:05.60891489Z"
 
 [[version_log]]
 pkg_source = "github"
 pkg_id = "181239873"
 version = "r353"
-install_time = "2026-09-30T03:16:44.904700610Z"
+install_time = "2026-09-30T03:16:44.90470061Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -761,6 +831,12 @@ pkg_source = "github"
 pkg_id = "181240897"
 version = "r194"
 install_time = "2026-10-25T15:10:26.394321389Z"
+
+[[version_log]]
+pkg_source = "github"
+pkg_id = "181240897"
+version = "r197"
+install_time = "2026-12-05T06:05:50.64669548Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -832,7 +908,7 @@ install_time = "2026-09-30T03:16:44.806896509Z"
 pkg_source = "github"
 pkg_id = "181242114"
 version = "r268"
-install_time = "2026-10-25T15:10:26.389556090Z"
+install_time = "2026-10-25T15:10:26.38955609Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -851,6 +927,18 @@ pkg_source = "github"
 pkg_id = "181242114"
 version = "r272"
 install_time = "2026-11-13T15:55:24.394397991Z"
+
+[[version_log]]
+pkg_source = "github"
+pkg_id = "181242114"
+version = "r273"
+install_time = "2026-12-05T06:05:50.819380981Z"
+
+[[version_log]]
+pkg_source = "github"
+pkg_id = "181242114"
+version = "r274"
+install_time = "2026-12-09T13:56:12.99988397Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -908,6 +996,12 @@ install_time = "2026-09-17T12:45:20.123714087Z"
 
 [[version_log]]
 pkg_source = "github"
+pkg_id = "315809051"
+version = "v102"
+install_time = "2026-12-05T06:05:50.99502871Z"
+
+[[version_log]]
+pkg_source = "github"
 pkg_id = "379119807"
 version = "3.9.106"
 install_time = "2026-09-17T12:44:14.500318605Z"
@@ -916,7 +1010,7 @@ install_time = "2026-09-17T12:44:14.500318605Z"
 pkg_source = "github"
 pkg_id = "379119807"
 version = "3.9.108"
-install_time = "2026-09-19T17:26:41.578637540Z"
+install_time = "2026-09-19T17:26:41.57863754Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -946,7 +1040,13 @@ install_time = "2026-11-05T15:31:55.361774413Z"
 pkg_source = "github"
 pkg_id = "379119807"
 version = "3.9.117"
-install_time = "2026-11-09T14:42:46.939977700Z"
+install_time = "2026-11-09T14:42:46.9399777Z"
+
+[[version_log]]
+pkg_source = "github"
+pkg_id = "379119807"
+version = "3.9.119"
+install_time = "2026-12-05T06:05:50.70663958Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -983,6 +1083,12 @@ pkg_source = "github"
 pkg_id = "564117101"
 version = "v82"
 install_time = "2026-09-17T12:44:55.979979031Z"
+
+[[version_log]]
+pkg_source = "github"
+pkg_id = "564117101"
+version = "v83"
+install_time = "2026-12-05T06:05:50.677329797Z"
 
 [[version_log]]
 pkg_source = "github"
@@ -1040,6 +1146,12 @@ install_time = "2026-09-17T12:44:37.449126057Z"
 
 [[version_log]]
 pkg_source = "github"
+pkg_id = "831145022"
+version = "v113"
+install_time = "2026-12-05T06:05:50.664535305Z"
+
+[[version_log]]
+pkg_source = "github"
 pkg_id = "99789256"
 version = "11.2.0.6"
 install_time = "2026-09-17T12:40:46.473299966Z"
@@ -1073,3 +1185,9 @@ pkg_source = "wowi"
 pkg_id = "7032"
 version = "v4.4.1-release"
 install_time = "2026-11-09T14:42:46.907636641Z"
+
+[[version_log]]
+pkg_source = "wowi"
+pkg_id = "7032"
+version = "v4.5.0-release"
+install_time = "2026-12-05T06:05:51.106142286Z"
