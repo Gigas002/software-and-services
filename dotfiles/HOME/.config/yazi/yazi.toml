@@ -1,6 +1,15 @@
 [mgr]
 linemode = "mtime_full"
 
+[opener]
+open = [
+	{ run = "xdg-open %s1", desc = "Open", for = "linux", orphan = true },
+]
+reveal = [
+	{ run = "xdg-open %d1", desc = "Reveal", for = "linux", orphan = true },
+	{ run = "clear; exiftool %s1; echo 'Press enter to exit'; read _", desc = "Show EXIF", for = "unix", block = true },
+]
+
 [plugin]
 prepend_fetchers = [
 	{ url = "*", run = "git", group = "git" },
