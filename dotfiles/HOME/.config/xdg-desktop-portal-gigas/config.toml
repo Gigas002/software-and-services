@@ -1,0 +1,120 @@
+log_level = "warn"
+
+[filechooser]
+enabled = true
+script = "yazi-alacritty.sh"
+default_dir = "~"
+open_mode = "suggested"
+save_mode = "last"
+create_help_file = true
+
+[filechooser.env]
+
+[screenshot]
+enabled = true
+script = "screenshot.sh"
+colorpicker_script = "colorpicker.sh"
+save_dir = "~/.cache/xdg-desktop-portal-gigas/screenshots"
+
+[screenshot.env]
+
+[appchooser]
+enabled = true
+script = "appchooser.sh"
+
+[appchooser.env]
+
+[wallpaper]
+enabled = true
+script = "wallpaper.sh"
+
+[wallpaper.env]
+
+[notification]
+enabled = true
+script = "notification.sh"
+
+[notification.env]
+
+[access]
+enabled = true
+script = "access.sh"
+
+[access.env]
+
+[settings]
+enabled = true
+color_scheme = "dark"
+accent_color = "#c74ded"
+contrast = "normal"
+
+[settings.env]
+
+[settings.namespaces."org.gnome.desktop.interface"]
+color-scheme = "prefer-dark"
+gtk-theme = "Sweet"
+icon-theme = "Sweet-Rainbow"
+cursor-theme = "Sweet-cursors"
+cursor-size = 24
+font-name = "NotoSans Nerd Font 10"
+document-font-name = "NotoSans Nerd Font 10"
+monospace-font-name = "CaskaydiaCove Nerd Font Mono 10"
+font-antialiasing = "rgba"
+font-hinting = "full"
+text-scaling-factor = 1.0
+
+[inhibit]
+enabled = true
+script = "inhibit.sh"
+
+[inhibit.env]
+
+# Needs waycast (not installed yet); ScreenCast stays on xdg-desktop-portal-hyprland until then.
+[screencast]
+enabled = false
+script = "screencast.sh"
+
+[screencast.env]
+
+[email]
+enabled = true
+script = "email.sh"
+
+[email.env]
+
+[account]
+enabled = true
+script = "account.sh"
+
+[account.env]
+
+# Needs CUPS (lp, lpstat), which is not installed.
+[print]
+enabled = false
+script = "print.sh"
+
+[print.env]
+
+[background]
+enabled = true
+script = "background.sh"
+
+[background.env]
+
+[lockdown]
+enabled = true
+disable_printing = false
+disable_save_to_disk = false
+disable_application_handlers = false
+disable_location = false
+disable_camera = false
+disable_microphone = false
+disable_sound_output = false
+
+[dynamiclauncher]
+enabled = true
+script = "dynamiclauncher.sh"
+
+[dynamiclauncher.env]
+# Space-separated app ids allowed to install launchers without asking.
+# XDP_GIGAS_TRUSTED_APPS = ""
