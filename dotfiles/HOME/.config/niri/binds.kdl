@@ -8,7 +8,7 @@ binds {
     Alt+Return { fullscreen-window; }
     Mod+L { spawn "swaylock"; }
     Ctrl+Escape { spawn-sh "killall abar || abar --config ~/.config/abar/niri_config.toml"; }
-    Print { spawn-sh "wayshot -g \"$(waysip -d --freeze)\" | wl-copy"; }
+    Print { spawn-sh "wayfreeze -- sh -c 'wayshot -G \"$(waysip -d)\"' | wl-copy"; }
 
     // Applications
     Mod+T { spawn "alacritty"; }

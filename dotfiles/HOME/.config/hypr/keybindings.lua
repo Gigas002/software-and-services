@@ -17,9 +17,9 @@ local launcher       = "tofi"
 -- Complex commands
 local lock           = "hyprlock"
 local bar            = "killall abar || abar --config ~/.config/abar/hyprland_config.toml"
-local selector       = "waysip -d --freeze"
-local screenshot     = "wayshot -G \"$(" .. selector .. ")\" | wl-copy"
-local screenshot_web = "wayshot -G \"$(" .. selector .. ")\" --encoding png | wl-copy"
+local frozen         = function(cmd) return "wayfreeze -- sh -c '" .. cmd .. "' | wl-copy" end
+local screenshot     = frozen("wayshot -G \"$(waysip -d)\"")
+local screenshot_web = frozen("wayshot -G \"$(waysip -d)\" --encoding png")
 
 -- ┌─────────────────────────────────────────┐
 -- │  Window / session actions               │

@@ -16,7 +16,7 @@ bindsym Mod1+Return fullscreen toggle
 # fail until it (or an alternative locker) is installed.
 bindsym $mod+l exec swaylock
 bindsym Ctrl+Escape exec sh -c 'killall abar || abar --config ~/.config/abar/sway_config.toml'
-bindsym Print exec sh -c 'wayshot -g "$(waysip -d --freeze)" | wl-copy'
+bindsym Print exec wayfreeze -- sh -c 'wayshot -G "$(waysip -d)"' | wl-copy
 
 # Applications
 bindsym $mod+t exec $term
