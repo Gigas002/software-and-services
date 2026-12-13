@@ -36,7 +36,7 @@ hl.env("QT_ENABLE_HIGHDPI_SCALING", "1")
 hl.env("TERMINAL", "alacritty")
 
 -- Editors
-hl.env("EDITOR", "helix")
+hl.env("EDITOR", "ms")
 hl.env("VISUAL", "zeditor")
 
 -- Steam: force 64-bit runtime client

@@ -19,6 +19,6 @@ import = ["themes/Sweet.toml"]
 shell = "nu"
 
 [env]
-EDITOR = "helix"
+EDITOR = "ms"
 VISUAL = "zeditor"
 

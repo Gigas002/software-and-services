@@ -2,7 +2,7 @@ $env.MICRO_TRUECOLOR = "1"
 
 match $nu.os-info.name {
     "linux" => {
-        $env.EDITOR = "helix"
+        $env.EDITOR = "ms"
         $env.VISUAL = "zeditor"
         $env.DIFFPROG = "zeditor --wait --diff"
         $env.STARSHIP_CONFIG = ($nu.home-dir | path join ".config" "starship" "config.toml")
