@@ -15,13 +15,11 @@ bluez-utils
 bottom
 brightnessctl
 cachy-chroot
-cachyos-fish-config
 cachyos-hooks
 cachyos-keyring
 cachyos-mirrorlist
 cachyos-rate-mirrors
 cachyos-settings
-cachyos-sysctl-manager
 cachyos-v4-mirrorlist
 calendar-tui
 candy-icons-git
@@ -140,8 +138,10 @@ umu-launcher-nolib32
 uv
 vulkan-radeon
 wau
-wayshot-experimental
-waysip-experimental
+wayfreeze
+waypicker
+wayshot-ng
+waysip-ng
 which
 wild
 wine-cachyos
