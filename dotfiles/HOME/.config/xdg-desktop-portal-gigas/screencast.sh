@@ -1,8 +1,9 @@
 #!/usr/bin/env sh
-# ScreenCast with waycast, picking an output, a window (wayshot + jaq) or a
+# ScreenCast with waycast, picking an output, a workspace (Hyprland: its output, frozen while
+# another one is shown), a window (wayshot + jaq) or a
 # region (waysip-ng) in tofi. A restored choice is reused without asking while its
 # output or window still exists.
-# Needs: waycast, wayshot, waysip (waysip-ng: `-f %o`), tofi, jaq.
+# Needs: waycast, wayshot, waysip (waysip-ng: `-f %o`), tofi, jaq; for workspaces hyprctl, socat.
 
 set -eu
 
@@ -33,6 +34,16 @@ has_window() {
     wayshot --no-config --list-toplevels-json | jaq -e --arg id "$1" 'any(.[]; .identifier == $id)' >/dev/null
 }
 
+# Workspaces of Hyprland as "<id>\t<output>\t<shown: true|false>\t<name>", special ones left
+# out; none elsewhere.
+workspaces() {
+    [ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ] && command -v socat >/dev/null || return 0
+    shown="$(hyprctl monitors -j | jaq -c '[.[].activeWorkspace.id]')" || return 0
+    hyprctl workspaces -j | jaq -r --argjson shown "$shown" '
+        sort_by(.id)[] | select(.name | startswith("special") | not) |
+        .id as $id | "\($id)\t\(.monitor)\t\(any($shown[]; . == $id))\t\(.name)"'
+}
+
 # Streams "<kind> <restore text>", replacing this shell with waycast.
 cast() {
     kind="$1"
@@ -40,15 +51,22 @@ cast() {
     case "$1" in
     output)
         printf '%s output %s\n' "$kind" "$2" > "$out"
-        exec waycast --pipewire $cursor -o "$2"
+        exec waycast --pipewire --fps 60 $cursor -o "$2"
         ;;
     toplevel)
         printf '%s toplevel %s\n' "$kind" "$2" > "$out"
-        exec waycast --pipewire $cursor --toplevel "$2"
+        exec waycast --pipewire --fps 60 $cursor --toplevel "$2"
+        ;;
+    workspace)
+        # The output, frozen while it shows another workspace. The guard gets this shell's
+        # pid, which waycast keeps.
+        printf '%s workspace %s %s\n' "$kind" "$2" "$3" > "$out"
+        "$script_dir/_workspace-guard.sh" "$$" "$2" "$3" </dev/null >/dev/null 2>&1 &
+        exec waycast --pipewire --fps 60 $cursor -o "$3"
         ;;
     region)
         printf '%s region %s %s\n' "$kind" "$2" "$3" > "$out"
-        exec waycast --pipewire $cursor -o "$2" -G "$3"
+        exec waycast --pipewire --fps 60 $cursor -o "$2" -G "$3"
         ;;
     esac
 }
@@ -61,6 +79,13 @@ output)
     ;;
 toplevel)
     if offers window && [ -n "${2:-}" ] && has_window "$2"; then cast window toplevel "$2"; fi
+    ;;
+workspace)
+    # Only while it's shown: a restore never switches workspaces by itself.
+    if offers monitor && [ -n "${3:-}" ] &&
+        workspaces | cut -f1-3 | grep -qxF -- "$(printf '%s\t%s\ttrue' "$2" "$3")"; then
+        cast monitor workspace "$2" "$3"
+    fi
     ;;
 region)
     if offers monitor && [ -n "${3:-}" ] && has_output "$2"; then
@@ -75,6 +100,7 @@ esac
 menu="$(
     if offers monitor; then
         wayshot --no-config -l | sed 's/^/Monitor: /'
+        workspaces | awk -F '\t' '{ printf "Workspace: %s (%s) [%s]\n", $4, $2, $1 }'
         printf 'Region…\n'
     fi
     if offers window; then
@@ -90,6 +116,22 @@ choice="$(printf '%s\n' "$menu" | "$script_dir/_tofi-dmenu.sh" "${app##*.}: ")" 
 case "$choice" in
 "Monitor: "*)
     cast monitor output "${choice#Monitor: }"
+    ;;
+"Workspace: "*)
+    id="${choice##*\[}"
+    id="${id%\]}"
+    line="$(workspaces | awk -F '\t' -v id="$id" '$1 == id')"
+    [ -n "$line" ] || exit 0
+    if [ "$(printf '%s\n' "$line" | cut -f3)" = false ]; then
+        # Bring it up, so the stream starts with it.
+        case "$id" in
+        -*) target="name:$(printf '%s\n' "$line" | cut -f4)" ;;
+        *) target="$id" ;;
+        esac
+        hyprctl dispatch "hl.dsp.focus({ workspace = '$target' })" >/dev/null
+        sleep 0.6
+    fi
+    cast monitor workspace "$id" "$(printf '%s\n' "$line" | cut -f2)"
     ;;
 "Region…")
     picked="$(waysip -f '%o %x,%y %wx%h')" || exit 0
