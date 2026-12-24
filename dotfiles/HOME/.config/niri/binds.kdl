@@ -16,7 +16,7 @@ binds {
     Mod+C { spawn "zeditor"; }
     Mod+F { spawn "firefox"; }
     Ctrl+Shift+Escape { spawn "alacritty" "-e" "btm"; }
-    Mod+R { spawn-sh "tofi --output \"$(niri msg --json focused-output | jq -r .name)\""; }
+    Mod+R { spawn-sh "tofi --output \"$(niri msg --json focused-output | jaq -r .name)\""; }
 
     // Focus (niri: columns + windows in column)
     Mod+Left { focus-column-left; }
