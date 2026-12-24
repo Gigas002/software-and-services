@@ -69,9 +69,8 @@ script = "inhibit.sh"
 
 [inhibit.env]
 
-# Needs waycast (not installed yet); ScreenCast stays on xdg-desktop-portal-hyprland until then.
 [screencast]
-enabled = false
+enabled = true
 script = "screencast.sh"
 
 [screencast.env]

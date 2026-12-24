@@ -2,7 +2,7 @@
 # Background on Hyprland. App states from hyprctl (a window's class is
 # its app id), the background prompt in tofi, autostart entries in
 # ~/.config/autostart.
-# Needs: hyprctl, jq, tofi.
+# Needs: hyprctl, jaq, tofi.
 
 set -eu
 
@@ -15,8 +15,8 @@ out="${XDP_GIGAS_OUT:?XDP_GIGAS_OUT is required}"
 
 case "${XDP_GIGAS_MODE:-}" in
 app-state)
-    active="$(hyprctl activewindow -j | jq -r '.class // empty')"
-    hyprctl clients -j | jq -r '.[].class | select(. != "")' | sort -u |
+    active="$(hyprctl activewindow -j | jaq -r '.class // empty')"
+    hyprctl clients -j | jaq -r '.[].class | select(. != "")' | sort -u |
         while IFS= read -r class; do
             if [ "$class" = "$active" ]; then
                 printf '%s active\n' "$class"

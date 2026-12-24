@@ -1,8 +1,8 @@
 #!/usr/bin/env sh
-# ScreenCast with waycast, picking an output, a window (wayshot + jq) or a
+# ScreenCast with waycast, picking an output, a window (wayshot + jaq) or a
 # region (waysip-ng) in tofi. A restored choice is reused without asking while its
 # output or window still exists.
-# Needs: waycast, wayshot, waysip (waysip-ng: `-f %o`), tofi, jq.
+# Needs: waycast, wayshot, waysip (waysip-ng: `-f %o`), tofi, jaq.
 
 set -eu
 
@@ -30,7 +30,7 @@ has_output() {
 }
 
 has_window() {
-    wayshot --no-config --list-toplevels-json | jq -e --arg id "$1" 'any(.[]; .identifier == $id)' >/dev/null
+    wayshot --no-config --list-toplevels-json | jaq -e --arg id "$1" 'any(.[]; .identifier == $id)' >/dev/null
 }
 
 # Streams "<kind> <restore text>", replacing this shell with waycast.
@@ -79,7 +79,7 @@ menu="$(
     fi
     if offers window; then
         wayshot --no-config --list-toplevels-json |
-            jq -r '.[] | "Window: \(.app_id) — \(.title) [\(.identifier)]"'
+            jaq -r '.[] | "Window: \(.app_id) — \(.title) [\(.identifier)]"'
     fi
 )"
 choice="$(printf '%s\n' "$menu" | "$script_dir/_tofi-dmenu.sh" "Share screen with ${XDP_GIGAS_APP_ID:-app}: ")" || choice=""
