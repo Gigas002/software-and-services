@@ -33,7 +33,7 @@ hl.window_rule({
 
 hl.window_rule({
     name    = "windowrule-xdg-desktop-portals",
-    match   = { class = "^(xdg-desktop-portal-gtk|xdg-desktop-portal-kde|xdg-desktop-portal-hyprland)(.*)$" },
+    match   = { class = "^(xdg-desktop-portal-gtk|xdg-desktop-portal-kde)(.*)$" },
     opacity = "0.80 0.80",
 })
 
@@ -138,7 +138,7 @@ hl.window_rule({
 
 hl.window_rule({
     name  = "windowrule-floating-portals",
-    match = { class = "^(org.freedesktop.impl.portal.desktop.kde|xdg-desktop-portal-gtk|xdg-desktop-portal-kde|xdg-desktop-portal-hyprland)(.*)$" },
+    match = { class = "^(org.freedesktop.impl.portal.desktop.kde|xdg-desktop-portal-gtk|xdg-desktop-portal-kde)(.*)$" },
     float = true,
 })
 
