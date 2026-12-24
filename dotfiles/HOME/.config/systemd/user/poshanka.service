@@ -2,7 +2,7 @@
 Description=Wayland popup notification subscriber (poshanka)
 Documentation=https://github.com/Gigas002/poshanka
 After=graphical-session.target notred.service
-Wants=notred.service
+Requires=notred.service
 PartOf=graphical-session.target
 
 [Service]
@@ -12,4 +12,4 @@ Restart=on-failure
 RestartSec=2
 
 [Install]
-WantedBy=graphical-session.target
+WantedBy=hyprland-session.target

@@ -5,10 +5,11 @@ After=graphical-session-pre.target
 PartOf=graphical-session.target
 
 [Service]
-Type=simple
+Type=dbus
+BusName=org.freedesktop.Notifications
 ExecStart=notred
 Restart=on-failure
 RestartSec=2
 
 [Install]
-WantedBy=graphical-session.target
+WantedBy=hyprland-session.target
