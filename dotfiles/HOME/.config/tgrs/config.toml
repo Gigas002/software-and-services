@@ -6,6 +6,11 @@ show_title_bar = true
 use_emoji_icons = true
 download_dir = "~/downloads/Telegram Desktop"
 
+[gui]
+font_family = "NotoSans Nerd Font"
+fonts_fallback = ["sans-serif", "CaskaydiaCove Nerd Font Mono", "monospace", "Noto Sans CJK JP", "emoji"]
+font_size = 14.0
+
 [logger]
 level = "info"
 rotation = "daily"
