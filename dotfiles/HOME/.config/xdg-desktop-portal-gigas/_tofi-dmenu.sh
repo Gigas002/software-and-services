@@ -8,8 +8,21 @@ set -eu
 
 prompt="${1:-}"
 
+# The output that has focus, from the compositor: tofi doesn't look for it.
+focused_output() {
+    if [ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]; then
+        hyprctl monitors -j | jaq -r '.[] | select(.focused) | .name'
+    elif [ -n "${NIRI_SOCKET:-}" ]; then
+        niri msg --json focused-output | jaq -r '.name // empty'
+    elif [ -n "${SWAYSOCK:-}" ]; then
+        swaymsg -t get_outputs | jaq -r '.[] | select(.focused) | .name'
+    fi
+}
+
+output="$(focused_output 2>/dev/null)" || output=""
+
 if [ -z "$prompt" ]; then
-    exec tofi --mode dmenu
+    exec tofi --mode dmenu ${output:+--output "$output"}
 fi
 
 tofi_dir="${XDG_CONFIG_HOME:-$HOME/.config}/tofi"
@@ -79,5 +92,5 @@ else
 fi
 
 status=0
-tofi --mode dmenu --theme "$tmp_theme" || status=$?
+tofi --mode dmenu --theme "$tmp_theme" ${output:+--output "$output"} || status=$?
 exit "$status"

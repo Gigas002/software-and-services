@@ -82,7 +82,10 @@ menu="$(
             jaq -r '.[] | "Window: \(.app_id) — \(.title) [\(.identifier)]"'
     fi
 )"
-choice="$(printf '%s\n' "$menu" | "$script_dir/_tofi-dmenu.sh" "Share screen with ${XDP_GIGAS_APP_ID:-app}: ")" || choice=""
+# A short prompt (`Isocast: ` for dev.isocast.Isocast): tofi lists the entries to its right,
+# so a long one leaves them no room.
+app="${XDP_GIGAS_APP_ID:-share}"
+choice="$(printf '%s\n' "$menu" | "$script_dir/_tofi-dmenu.sh" "${app##*.}: ")" || choice=""
 
 case "$choice" in
 "Monitor: "*)
