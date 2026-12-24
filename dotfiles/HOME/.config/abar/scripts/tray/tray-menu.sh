@@ -10,7 +10,7 @@
 # tray/sway_menu.sh, which set it via each compositor's own IPC and then
 # exec this script.
 #
-# Requires: trayctl, jq, tofi
+# Requires: trayctl, jaq, tofi
 #
 # Env vars:
 #   DMENU_CMD     override the dmenu command passed to trayctl
@@ -33,7 +33,7 @@ items=$(trayctl items 2>/dev/null) || exit 1
 [ -z "$items" ] && exit 0
 
 # Build a display list: prefer title, fall back to app_id.
-display=$(printf '%s' "$items" | jq -r '.[] | (.title // .app_id)')
+display=$(printf '%s' "$items" | jaq -r '.[] | (.title // .app_id)')
 [ -z "$display" ] && exit 0
 
 selected=$(printf '%s\n' "$display" | eval "$TOFI_CMD" 2>/dev/null)
@@ -41,7 +41,7 @@ selected=$(printf '%s\n' "$display" | eval "$TOFI_CMD" 2>/dev/null)
 
 # Map display name back to app_id (first match).
 app_id=$(printf '%s' "$items" \
-    | jq -r --arg sel "$selected" \
+    | jaq -r --arg sel "$selected" \
         '.[] | select((.title // .app_id) == $sel) | .app_id' \
     | head -1)
 [ -z "$app_id" ] && exit 0

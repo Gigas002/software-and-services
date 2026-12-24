@@ -2,7 +2,7 @@
 # MPRIS media info script for abar using playerctl.
 #
 # Emits one JSON line on startup and on every metadata change.
-# Requires: playerctl, jq
+# Requires: playerctl, jaq
 #
 # Env vars:
 #   ABAR_MPRIS_FORMAT   playerctl format string (default: {{artist}} — {{title}})
@@ -12,7 +12,7 @@
 [ -z "$ABAR_MPRIS_FORMAT" ] && ABAR_MPRIS_FORMAT='{{artist}} — {{title}}'
 
 json_text() {
-    jq -cn --arg t "$1" '{text: $t}'
+    jaq -cn --arg t "$1" '{text: $t}'
 }
 
 # Emit current state immediately on startup.

@@ -2,8 +2,8 @@
 
 emit_window() {
     local title
-    title=$(niri msg --json focused-window 2>/dev/null | jq -r '.title // ""')
-    jq -cn --arg text "$title" '{text: $text}'
+    title=$(niri msg --json focused-window 2>/dev/null | jaq -r '.title // ""')
+    jaq -cn --arg text "$title" '{text: $text}'
 }
 
 # niri's event-stream replays the full current state as its first events

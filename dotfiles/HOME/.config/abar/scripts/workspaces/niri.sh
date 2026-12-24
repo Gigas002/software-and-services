@@ -9,7 +9,7 @@ VISIBILITY="${ABAR_WS_VISIBILITY:-all_monitors}"
 
 emit_workspaces() {
     local text
-    text=$(niri msg --json workspaces | jq -r \
+    text=$(niri msg --json workspaces | jaq -r \
         --arg ac "$ACTIVE_COLOR" \
         --arg ic "$INACTIVE_COLOR" \
         --arg vis "$VISIBILITY" '
@@ -27,7 +27,7 @@ emit_workspaces() {
         join("  ")
     ')
 
-    jq -cn --arg text "$text" '{text: $text, markup: true}'
+    jaq -cn --arg text "$text" '{text: $text, markup: true}'
 }
 
 # niri's event-stream replays the full current state as its first events

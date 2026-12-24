@@ -2,7 +2,7 @@
 
 get_and_format_layout() {
     # 1. Ask compositor for layout (returns e.g., "English (US)")
-    RAW=$(hyprctl devices -j | jq -r '.keyboards[] | select(.main == true) | .active_keymap')
+    RAW=$(hyprctl devices -j | jaq -r '.keyboards[] | select(.main == true) | .active_keymap')
 
     # 2. Map long names to your preferred short custom text format
     case "$RAW" in

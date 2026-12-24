@@ -10,11 +10,11 @@ VISIBILITY="${ABAR_WS_VISIBILITY:-all_monitors}"
 emit_workspaces() {
     local active active_id active_mon
     active=$(hyprctl activeworkspace -j)
-    active_id=$(jq '.id' <<<"$active")
-    active_mon=$(jq -r '.monitor' <<<"$active")
+    active_id=$(jaq '.id' <<<"$active")
+    active_mon=$(jaq -r '.monitor' <<<"$active")
 
     local text
-    text=$(hyprctl workspaces -j | jq -r \
+    text=$(hyprctl workspaces -j | jaq -r \
         --argjson active "$active_id" \
         --arg mon "$active_mon" \
         --arg vis "$VISIBILITY" \
@@ -32,7 +32,7 @@ emit_workspaces() {
         join("  ")
     ')
 
-    jq -cn --arg text "$text" '{text: $text, markup: true}'
+    jaq -cn --arg text "$text" '{text: $text, markup: true}'
 }
 
 # Emit current state on startup.

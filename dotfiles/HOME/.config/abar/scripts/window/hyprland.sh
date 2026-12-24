@@ -2,8 +2,8 @@
 
 emit_window() {
     local title
-    title=$(hyprctl activewindow -j 2>/dev/null | jq -r '.title // ""')
-    jq -cn --arg text "$title" '{text: $text}'
+    title=$(hyprctl activewindow -j 2>/dev/null | jaq -r '.title // ""')
+    jaq -cn --arg text "$title" '{text: $text}'
 }
 
 # Emit current active window title on startup.
