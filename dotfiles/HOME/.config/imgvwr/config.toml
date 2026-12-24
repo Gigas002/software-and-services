@@ -1,7 +1,9 @@
 [window]
 decorations = true
 antialiasing = true
+renderer = "auto"
 
 [viewer]
-scale_step = 0.08
+scale_step = 0.05
 filter_method = "catmull_rom"
+prefetch = false
