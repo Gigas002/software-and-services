@@ -25,7 +25,7 @@ bindsym $mod+c exec $editor
 bindsym $mod+f exec $browser
 bindsym Ctrl+Shift+Escape exec $term -e $sysmon
 # Launch tofi on whichever output currently has focus
-bindsym $mod+r exec sh -c 'tofi --output "$(swaymsg -t get_outputs | jq -r ".[] | select(.focused) | .name")"'
+bindsym $mod+r exec sh -c 'tofi --output "$(swaymsg -t get_outputs | jaq -r ".[] | select(.focused) | .name")"'
 
 # Focus
 bindsym $mod+Left focus left
